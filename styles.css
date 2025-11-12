@@ -1,0 +1,949 @@
+/* ====== GLOBAL STYLES ====== */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #ff6b00;
+  background: #f8faf9;
+}
+
+h1, h2, h3 {
+  margin: 0;
+  color: orange;
+  text-align: center;
+}
+
+
+/* ====== HEADER ====== */
+header {
+  background-color: #046307;
+  color: ;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  flex-wrap: wrap;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+header .logo img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+nav{
+  display: flex;
+  justify-content: space-between;
+  align-items:flex-end;
+  position: fixed;
+  right: 25px;
+  gap: 5px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  
+}
+
+nav a {
+  color: white;
+  font-weight: 500;
+  padding: 5px;
+}
+
+nav a.active,nav a:hover {
+  background: orange;
+  border-radius: 4px;
+}
+
+/* ====== HERO SECTION ====== */
+.hero {
+  background: linear-gradient(orange, orange),
+              url('../images/akwaibom-hero.jpg') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  /*padding: 150px 20px;*/
+}
+
+.hero-content h2 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.hero-content img {
+  width: 80%;
+}
+
+.btn-primary {
+  background-color: #ff6b00;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn-primary:hover {
+  background-color: green;
+}
+
+/* ====== ABOUT PREVIEW ====== */
+.about-preview {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  background-color: #fff;
+  gap: 30px;
+}
+
+.about-preview .text {
+  max-width: 500px;
+}
+
+.about-preview .image img {
+  width: 400px;
+  border-radius: 10px;
+}
+
+.btn-secondary {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #046307;
+  color: white;
+  border-radius: 4px;
+}
+
+.btn-secondary:hover {
+  background-color: orange;
+}
+
+/* ====== SERVICES SECTION ====== */
+.services-overview {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #e8f7e8;
+}
+
+.service-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.card {
+  background-color: white;
+  width: 280px;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  color: #046307;
+}
+
+.card a {
+  color: #ff6b00;
+  font-weight: 600;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+/* ====== NEWS SECTION ====== */
+.latest-news {
+  background-color: #fff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.news-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.news-item {
+  background: #f9f9f9;
+  width: 300px;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.news-item h3 {
+  color: green;
+}
+
+.news-item a {
+  color: #046307;
+  font-weight: bold;
+}
+
+/* ====== FOOTER ====== */
+footer {
+  background-color: #013220;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+footer .socials a {
+  color: #ff6b00;
+  margin: 0 5px;
+}
+
+footer .socials a:hover {
+  text-decoration: underline;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about-preview {
+    flex-direction: column;
+  }
+
+  .about-preview .image img {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .service-cards, .news-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-content h2 {
+    font-size: 2rem;
+  }
+}
+
+
+
+
+
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #fefdfb;
+  margin: 0;
+  color: #222;
+}
+
+header {
+  background: #0b6623;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 50px;
+}
+
+.service-card {
+  background: #fff;
+  border: 2px solid #0b6623;
+  border-radius: 8px;
+  width: 280px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 3px 5px rgba(0,0,0,0.1);
+}
+
+footer {
+  background: #022b10;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+
+
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background: #f7fafc;
+}
+
+header {
+  background: #00796b;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.budget-info, .finance-report {
+  padding: 40px;
+  background: white;
+  max-width: 800px;
+  margin: 20px auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+a {
+  color: #00796b;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer {
+  background: #004d40;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/*news and press release*/
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+  color: #333;
+}
+
+header {
+  background-color: green;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.news-hero {
+  background: linear-gradient(to right, green, green);
+  color: white;
+  padding: 60px;
+  text-align: center;
+}
+
+.news-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 40px;
+  gap: 20px;
+}
+
+.news-card {
+  background: #fff;
+  width: 300px;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.news-card a {
+  color: green;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+footer {
+  background: green;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/*ministries*/
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #fffaf2;
+}
+
+header {
+  background-color: #f58220;
+  padding: 20px;
+  text-align: center;
+  color: white;
+}
+
+.ministries-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 40px;
+}
+
+.ministry-card {
+  background: #fff;
+  padding: 20px;
+  border-left: 5px solid #f58220;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+}
+
+/*about page*/
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8fdf9;
+  margin: 0;
+  color: #333;
+}
+
+header {
+  background-color: #046307;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.about-hero {
+  background: url('../images/akwaibom-banner.jpg') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.leadership {
+  padding: 40px;
+  max-width: 800px;
+  margin: auto;
+}
+
+footer {
+  background-color: #013220;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+
+/*image slider of akwa ibom city view*/
+.slider {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  height: 400px;
+  overflow: hidden;
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.slides img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  left: 100%;
+  opacity: 0;
+  transition: all 1s ease-in-out;
+}
+
+/* Active image shows up */
+.slides img.active {
+  left: 0;
+  opacity: 1;
+}
+
+/* Exit animation */
+.slides img.exit {
+  left: -100%;
+  opacity: 0;
+}
+
+
+/*news release*/
+
+
+/* NEWS CARDS */
+.news-card {
+  background-color: #ffffff;
+  border: 2px solid #ffe0b2;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease;
+  margin-bottom: 30px;
+   margin-left: auto;
+  margin-right: auto;
+  display: block;
+  width: 50%;
+  margin-top: 2rem;
+
+}
+
+news-image{
+  width: 40%;
+height: auto;
+object-fit: cover;
+display: block;
+margin: 0;
+}
+
+.card-body{
+padding: 20px;
+color: #333;
+
+}
+.news-card:hover {
+  box-shadow: 0 8px 24px rgba(255, 152, 0, 0.2); /* light orange shadow */
+}
+
+
+
+/* CARD BODY */
+.card-body {
+  padding: 20px;
+
+}
+
+.card-title {
+  font-size: 1.25rem;
+  color: green;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: ;
+}
+
+.text-muted {
+  font-size: 0.85rem;
+  color: #e65100;
+  opacity: 0.8;
+  margin-bottom: 8px;
+}
+
+/* CATEGORY BADGES */
+.category-badge {
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  background-color: green;
+  color: #ffffff;
+}
+
+/* BADGE COLOR OVERRIDES (ORANGE ONLY) */
+.bg-success,
+.bg-primary,
+.bg-warning {
+  background-color: green !important;
+  color: #ffffff !important;
+}
+
+/* READ MORE BUTTON */
+.btn-outline-success {
+  border-color: #ff9800;
+  color: #ff9800;
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-weight: 500;
+  transition: 0.3s;
+  background-color: transparent;
+}
+
+.btn-outline-success:hover {
+  background-color: #ff9800;
+  color: white;
+}
+
+/* FOOTER */
+footer {
+  background-color: green;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+  font-size: 0.95rem;
+  border-top: 4px solid green;
+  margin-top: 60px;
+}
+
+/* MEDIA QUERIES */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  .card-title {
+    font-size: 1.05rem;
+  }
+
+  main {
+    padding: 40px 15px;
+  }
+}
+
+
+
+/*history of akwa ibom*/
+/* ========== HISTORY PAGE STYLES ========== */
+.history-page {
+  background: #f8f9fa;
+  color: #222;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.8;
+  padding-top: 2px;
+}
+
+/* Header */
+.history-page .history-header {
+  background: linear-gradient(to right, #005b2f, #00a65a);
+  color: white;
+  text-align: center;
+  padding: 6px 20px;
+  border-bottom: 5px solid #ffcc00;
+}
+
+.history-page .history-header h1 {
+  font-size: 2.5rem;
+}
+
+.history-page .history-header .subtitle {
+  font-size: 1.1rem;
+  font-style: italic;
+}
+
+/* Main Container */
+.history-page .history-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+/* Left Images */
+.history-page .history-images {
+  float: left;
+  width: 45%;
+}
+
+.history-page .history-images img {
+  width: 100%;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Right Text */
+.history-page .history-text {
+  float: right;
+  width: 50%;
+  background: #fff;
+  padding: 2px 3px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.history-page .history-text h2 {
+  color: #005b2f;
+  border-left: 5px solid #ffcc00;
+  padding-left: 10px;
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+.history-page .history-text p {
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+/* Footer */
+.history-page .history-footer {
+  clear: both;
+  background: #005b2f;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 50px;
+  border-top: 4px solid #ffcc00;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .history-page .history-images,
+  .history-page .history-text {
+    float: none;
+    width: 100%;
+  }
+}
+
+
+/*contact page*/
+/* styles.css - Citizen Engagement Contact & Help
+   Mobile-first, responsive, accessible styling
+*/
+
+:root{
+  --max-width: 1100px;
+  --gap: 1rem;
+  --accent: #0b5ed7; /* change to government brand color */
+  --muted:white;
+  --bg: #f7f9fb;
+  --card-bg: #fff;
+  --radius: 8px;
+  --shadow: 0 6px 18px rgba(13, 30, 59, 0.06);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color-scheme: light;
+  font-size: 16px;
+}
+
+* { box-sizing: border-box; }
+html,body { height:100%; margin:0; background:var(--bg); color:#1b1b1b; }
+.container { max-width:var(--max-width); margin:1.25rem auto; padding:1rem; }
+
+/* Header */
+.section-header { text-align: left; margin-bottom: 1.25rem; }
+.section-header h1 { margin:0 0 .25rem 0; font-size:1.5rem; }
+.lead { margin:0; color:var(--muted); font-size:0.98rem; }
+
+/* Two-column grid */
+.grid { display:grid; grid-template-columns: 1fr; gap: var(--gap); align-items:start; }
+
+/* Card common */
+.card { background:var(--card-bg); padding:1rem; border-radius:var(--radius); box-shadow:var(--shadow); }
+.card h2 { margin-top:0; font-size:1.125rem; }
+
+/* Form card specifics */
+.form-card fieldset { border:0; padding:0; margin:0; }
+label { display:block; margin-top:0.75rem; font-weight:600; font-size:0.95rem; }
+input[type="text"], input[type="email"], input[type="tel"], select, textarea, input[type="file"] {
+  width:100%; margin-top:0.35rem; padding:.6rem .65rem; border:1px solid #d7dbe0; border-radius:6px; font-size:0.98rem;
+  background:#fff;
+}
+textarea { resize:vertical; min-height:110px; }
+
+.required { color: #b00020; margin-left: .15rem; font-weight:700; }
+
+.form-row { display:flex; gap:.5rem; align-items:center; margin-top:.75rem; }
+
+/* legal & actions */
+.form-legal { display:flex; gap:.5rem; align-items:flex-start; margin-top:0.8rem; font-size:0.95rem; }
+.form-legal input[type="checkbox"] { transform:scale(1.05); margin-top:0.15rem; }
+
+.form-actions { display:flex; gap:.5rem; margin-top:1rem; flex-wrap:wrap; }
+.btn-primary, .btn-secondary {
+  padding:.6rem .9rem; border-radius:6px; border:0; cursor:pointer; font-weight:600;
+}
+.btn-primary { background:var(--accent); color:white; }
+.btn-primary:hover { filter:brightness(.95); }
+.btn-secondary { background:transparent; border:1px solid #d0d4da; color:#333; }
+
+/* help column */
+.help-card .help-list details { margin-bottom:.6rem; }
+.help-card summary { cursor:pointer; font-weight:700; }
+.help-card p { margin:.35rem 0 0 0; color:var(--muted); }
+
+.contact-methods { list-style:none; padding:0; margin:0.4rem 0 0 0; color:var(--muted); }
+.contact-methods li { margin-bottom:.45rem; }
+
+/* Footer */
+.footer { margin-top:1.25rem; text-align:left; color:var(--muted); font-size:0.92rem; display:flex; gap:1rem; flex-wrap:wrap; align-items:center; justify-content:space-between; }
+.footer-links { list-style:none; padding:0; margin:0; display:flex; gap:0.75rem; flex-wrap:wrap; }
+.footer-links a { color:var(--muted); text-decoration:none; }
+.footer a:hover { text-decoration:underline; }
+
+/* misc */
+.muted { color:var(--muted); }
+.small { font-size:0.92rem; }
+.sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+
+/* Responsive layout for larger screens */
+@media (min-width:900px){
+  .grid { grid-template-columns: 2fr 1fr; gap:1.25rem; }
+  .section-header { display:flex; justify-content:space-between; align-items:flex-end; gap:1rem; }
+}
+
+/* subtle form focus styles for accessibility */
+input:focus, textarea:focus, select:focus, button:focus {
+  outline: 3px solid rgba(11,94,215,0.15);
+  box-shadow: 0 0 0 3px rgba(11,94,215,0.08);
+  border-color: var(--accent);
+}
+
+/* error state (for progressive enhancement if server returns error) */
+.input-error { border-color: #b00020; box-shad;
+}
+
+
+/*tourism*/
+
+#tourism-culture {
+  padding: 40px;
+  background: linear-gradient(green, orange);
+  text-align: center;
+}
+
+h2 {
+  color: orange;
+  box-shadow: 0 4px 10px green(0,0,0,0.1);
+  font: weight 100px;
+  margin: 30px;
+  border-color: green ;
+
+
+}
+   .subheading:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px green(0,0,0,0.2);
+   } 
+  
+#tourism-culture h1 {
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+#tourism-culture p {
+  font-size: 16px;
+  color: #faf5f2;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.subheading {
+  text-align: center;
+  font-size: 24px;
+  color: rgb(241, 90, 19);
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.tourism-cards {
+  display: flex;
+  text-decoration: none;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 280px;
+  text-align: left;
+  overflow: hidden;
+  border: 1px solid orange;
+  border-radius: 8px;
+  transition: transform 0.3s ease
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card h3 {
+  padding: 10px 15px 0;
+  color: green;
+  text-decoration: none;
+}
+
+.card p {
+  text-decoration: none;
+  padding: 0 15px 15px;
+  font-size: 14px;
+  color: #444;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+
+/*projects*/
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #eef4f5;
+  color: block;
+}
+
+header {
+  background: linear-gradient(green, green);
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  padding: 30px 10px;
+}
+
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 40px 20px;
+}
+.project-card {
+  background-color: white;
+  border: 1px solid orange;
+  border-radius: 8px;
+  width: 300px;
+  margin: 15px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+footer {
+  background-color: green;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}

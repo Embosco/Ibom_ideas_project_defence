@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Citizen Engagement — Contact & Help</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="main" class="container" role="main">
+    <header class="section-header" aria-labelledby="engage-title">
+      <h1 id="engage-title">Citizen Engagement — Contact & Help</h1>
+      <p class="lead">
+        We're here to help. Use the form to send questions or feedback, find
+        quick help topics, or request services. We'll respond within the
+        timelines published in our Service Charter.
+      </p>
+    </header>
+
+    <section class="grid">
+      <!-- Contact form -->
+      <article class="card form-card" aria-labelledby="contact-form-title">
+        <h2 id="contact-form-title">Contact / Submit a Request</h2>
+        <p class="muted">Fields marked <span aria-hidden="true">*</span> are required.</p>
+
+        <!-- NOTE: replace action="#" with your server endpoint or form service -->
+        <form id="contactForm" method="post" action="#" autocomplete="on" novalidate>
+          <fieldset>
+            <label for="fullName">Full name <span class="required">*</span></label>
+            <input id="fullName" name="fullName" type="text" required maxlength="100" placeholder="Jane Doe" />
+
+            <label for="email">Email address <span class="required">*</span></label>
+            <input id="email" name="email" type="email" required placeholder="name@example.gov" />
+
+            <label for="phone">Phone (optional)</label>
+            <input id="phone" name="phone" type="tel" pattern="^\+?[0-9\s\-\(\)]{7,20}$" placeholder="+234 800 123 4567" />
+
+            <label for="serviceType">Request type <span class="required">*</span></label>
+            <select id="serviceType" name="serviceType" required>
+              <option value="">Select...</option>
+              <option value="info">Information request</option>
+              <option value="feedback">Feedback / Complaint</option>
+              <option value="service">Request a service (e.g., permit)</option>
+              <option value="report">Report issue (infrastructure, safety)</option>
+            </select>
+
+            <label for="message">Message <span class="required">*</span></label>
+            <textarea id="message" name="message" rows="6" required maxlength="2000" placeholder="Please describe your request or feedback..."></textarea>
+
+            <div class="form-row">
+              <label for="upload" class="sr-only">Attach supporting document (optional)</label>
+              <input id="upload" name="attachment" type="file" aria-label="Attach supporting document (optional)" />
+            </div>
+
+            <div class="form-legal">
+              <input id="consent" name="consent" type="checkbox" required />
+              <label for="consent">I agree to the <a href="#" target="_blank" rel="noopener">privacy policy</a> and for this information to be used to respond to my enquiry.</label>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">Send request</button>
+              <button type="reset" class="btn-secondary">Reset</button>
+            </div>
+
+            <p class="note muted">
+              Prefer phone? Call <a href="tel:+2348000000000">+234 800 000 0000</a>.
+            </p>
+          </fieldset>
+        </form>
+      </article>
+
+      <!-- Help & quick resources -->
+      <aside class="card help-card" aria-labelledby="help-title">
+        <h2 id="help-title">Help & Self-Service</h2>
+
+        <div class="help-list">
+          <details open>
+            <summary>How to apply for a permit</summary>
+            <p>Step-by-step guide, documents required, fees and turnaround times. <a href="#">Read more</a></p>
+          </details>
+
+          <details>
+            <summary>Report a public infrastructure problem</summary>
+            <p>Tell us the location, attach photos, and choose the category (road, power, water).</p>
+          </details>
+
+          <details>
+            <summary>Track your existing request</summary>
+            <p>Enter your request ID to see progress updates. <a href="#">Track request</a></p>
+          </details>
+
+          <details>
+            <summary>Frequently asked questions (FAQ)</summary>
+            <p>Answers to common queries about services, payments, and timelines. <a href="#">View FAQs</a></p>
+          </details>
+        </div>
+
+        <hr />
+
+        <h3>Other ways to engage</h3>
+        <ul class="contact-methods" aria-label="Other ways to engage">
+          <li><strong>Phone:</strong> <a href="tel:+2348000000000">+234 800 000 0000</a> (Mon–Fri 8am–4pm)</li>
+          <li><strong>Email:</strong> <a href="mailto:citizen@state.gov.ng">citizen@state.gov.ng</a></li>
+          <li><strong>Social:</strong>
+            <a href="#" aria-label="Twitter">Twitter</a> ·
+            <a href="#" aria-label="Facebook">Facebook</a> ·
+            <a href="#" aria-label="YouTube">YouTube</a>
+          </li>
+        </ul>
+
+        <hr />
+
+        <h3>Service standards</h3>
+        <p class="muted small">We aim to acknowledge all queries within 48 working hours and provide full responses in line with our Service Charter.</p>
+      </aside>
+    </section>
+
+    <!-- Footer with quick links -->
+    <footer class="footer" role="contentinfo">
+      <nav aria-label="Help links">
+        <ul class="footer-links">
+          <li><a href="#">Accessibility</a></li>
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Service Charter</a></li>
+          <li><a href="#">Sitemap</a></li>
+        </ul>
+      </nav>
+      <p class="copyright">© <span id="year"></span> State Government — All rights reserved.</p>
+    </footer>
+  </main>
+
+  <!-- small script to set year; harmless and progressive enhancement -->
+  <script>
+    (function(){
+      var y = new Date().getFullYear();
+      var el = document.getElementById('year');
+      if (el) el.textContent = y;
+    })();
+  </script>
+</body>
+</html>
